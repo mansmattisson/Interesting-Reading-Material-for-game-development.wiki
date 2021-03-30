@@ -1,5 +1,5 @@
 # Game management 
-## Managment websits
+## Websits
 * [ Milanote (Moodboards)](https://milanote.com/)
 * [Notion (Project Managment)](https://www.notion.so)
 * [Trello (Project Managment)](https://trello.com)
