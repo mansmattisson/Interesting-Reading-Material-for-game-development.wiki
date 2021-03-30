@@ -8,6 +8,7 @@
 * [LEVEL DESIGN TIPS TO IMPROVE YOUR GAMES!](https://www.tribality.com/2020/03/11/level-design-tips-to-improve-your-games/)
 * [Blockmesh Tips From David Shaver](https://80.lv/articles/blockmesh-tips-from-david-shaver/)
 * [Level Design & Environment Art Tips and Techniques](https://www.youtube.com/watch?v=xN_dHI3lbis&ab_channel=IntoGames)
+* [(Basics) Video Game Level Design](https://www.nuclino.com/articles/level-design)
 ## Documentarys/ Talks 
 * [Ten Principles for Good Level Design](https://www.youtube.com/watch?v=iNEe3KhMvXM&t=2619s&ab_channel=GDC)
 * [World Design for Different Player Types](https://www.youtube.com/watch?v=Mlf_pXwYajE&ab_channel=GDC)
