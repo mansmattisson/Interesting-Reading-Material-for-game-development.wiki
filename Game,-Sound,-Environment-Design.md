@@ -7,6 +7,7 @@
 ## Podcast
 * [Game Dev Discussion GDD](https://open.spotify.com/show/7spDMpMZJ9dr3Ziu8bRwCA?si=AqHYkK-2QV-Rm6mhLASNtg)
 * [Game Dev Field Guide](https://open.spotify.com/show/7MHCdZLUyHLjmb3zc2XmJR?si=ZXpS66EETOCc8i4HtJD6KA)
+* [Think Like a Game Designer](https://www.thinklikeagamedesigner.com/podcast)
 ## Analysis
 * [Artificial Loneliness](https://www.youtube.com/watch?v=hUwTh4uSILg&t=378s&ab_channel=JacobGeller)
 # Sound Design
