@@ -5,6 +5,7 @@
 * [Molecule Design](https://iuliu-cosmin-oniscu.medium.com/molecule-design-439194cc82bf)
 * [Watch Dogs Legion - Level Design Talk ](https://iuliu-cosmin-oniscu.medium.com/watch-dogs-legion-the-borough-of-southwark-level-design-talk-a83dab505eb6)
 * [Level Design: The Linear Labyrinth](https://www.gamasutra.com/blogs/JackPritz/20200304/359062/Level_Design_The_Linear_Labyrinth.php)
+* [LEVEL DESIGN TIPS TO IMPROVE YOUR GAMES!](https://www.tribality.com/2020/03/11/level-design-tips-to-improve-your-games/)
 
 ## Documentarys/ Talks 
 * [Ten Principles for Good Level Design](https://www.youtube.com/watch?v=iNEe3KhMvXM&t=2619s&ab_channel=GDC)
