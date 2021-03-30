@@ -20,4 +20,5 @@
 Environment Design
 * [Game Environment Concept Art Fundamentals](https://learn.unity.com/project/game-environment-concept-design)
 * [GAME DESIGN AS AN INTERACTIVE LEARNINGENVIRONMENT FOR FOSTERING STUDENTS’ AND TEACHERS’MATHEMATICAL INQUIRY](https://www.researchgate.net/publication/226514983_Game_Design_as_an_Interactive_Learning_Environment_for_Fostering_Students'_and_Teachers'_Mathematical_Inquiry)
-* 
+* [Player-Centered Game Environments: Assessing Player Opinions, Experiences, and Issues](https://link.springer.com/chapter/10.1007/978-3-540-28643-1_40)
+
