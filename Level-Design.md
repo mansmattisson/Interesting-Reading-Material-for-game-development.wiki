@@ -2,6 +2,10 @@
 ## Articles
 * [How to design levels for a platformer](http://devmag.org.za/2011/07/04/how-to-design-levels-for-a-platformer/)
 * [How Inside's levels were designed](https://www.rockpapershotgun.com/how-insides-levels-were-designed)
+* [Molecule Design](https://iuliu-cosmin-oniscu.medium.com/molecule-design-439194cc82bf)
+* [Watch Dogs Legion - Level Design Talk ](https://iuliu-cosmin-oniscu.medium.com/watch-dogs-legion-the-borough-of-southwark-level-design-talk-a83dab505eb6)
+* [Level Design: The Linear Labyrinth](https://www.gamasutra.com/blogs/JackPritz/20200304/359062/Level_Design_The_Linear_Labyrinth.php)
+
 ## Documentarys/ Talks 
 * [Ten Principles for Good Level Design](https://www.youtube.com/watch?v=iNEe3KhMvXM&t=2619s&ab_channel=GDC)
 * [World Design for Different Player Types](https://www.youtube.com/watch?v=Mlf_pXwYajE&ab_channel=GDC)
@@ -13,6 +17,3 @@
 ## Analysis 
 * [CrossCode's Brilliant Level Design](https://www.youtube.com/watch?v=Dk9OEt02aDE&ab_channel=GameSoup)
 * [Level Design Analysis: Oxenfurt level in The Witcher 3: Wild Hunt](https://www.gamasutra.com/blogs/EduardoTassi/20200812/367874/Level_Design_Analysis_Oxenfurt_level_in_The_Witcher_3_Wild_Hunt.php)
-* [Molecule Design](https://iuliu-cosmin-oniscu.medium.com/molecule-design-439194cc82bf)
-* [Watch Dogs Legion - Level Design Talk ](https://iuliu-cosmin-oniscu.medium.com/watch-dogs-legion-the-borough-of-southwark-level-design-talk-a83dab505eb6)
-* [Level Design: The Linear Labyrinth](https://www.gamasutra.com/blogs/JackPritz/20200304/359062/Level_Design_The_Linear_Labyrinth.php)
