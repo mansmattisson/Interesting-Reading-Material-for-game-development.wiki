@@ -12,3 +12,6 @@
 * [Artificial Loneliness](https://www.youtube.com/watch?v=hUwTh4uSILg&t=378s&ab_channel=JacobGeller)
 # Sound Design
 * [Inside: A Game That Listens](https://open.spotify.com/show/7spDMpMZJ9dr3Ziu8bRwCA?si=AqHYkK-2QV-Rm6mhLASNtg)
+* [How to bring your game world to life with impactful sound design](https://www.gamesindustry.biz/articles/2020-08-03-how-to-bring-your-game-world-to-life-with-impactful-sound-design)
+* [Five Quick Sound Design Tips from Game Sound Design](https://soundgirls.org/five-quick-sound-design-tips-from-game-sound-design/)
+*  [The Power of Video Game Audio in Telling Visual Stories](https://www.gamedesigning.org/learn/video-game-sound/)
