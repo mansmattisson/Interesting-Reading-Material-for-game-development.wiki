@@ -17,8 +17,10 @@
 * [Five Quick Sound Design Tips from Game Sound Design](https://soundgirls.org/five-quick-sound-design-tips-from-game-sound-design/)
 *  [The Power of Video Game Audio in Telling Visual Stories](https://www.gamedesigning.org/learn/video-game-sound/)
 
-Environment Design
+# Environment Design
 * [Game Environment Concept Art Fundamentals](https://learn.unity.com/project/game-environment-concept-design)
 * [GAME DESIGN AS AN INTERACTIVE LEARNINGENVIRONMENT FOR FOSTERING STUDENTS’ AND TEACHERS’MATHEMATICAL INQUIRY](https://www.researchgate.net/publication/226514983_Game_Design_as_an_Interactive_Learning_Environment_for_Fostering_Students'_and_Teachers'_Mathematical_Inquiry)
 * [Player-Centered Game Environments: Assessing Player Opinions, Experiences, and Issues](https://link.springer.com/chapter/10.1007/978-3-540-28643-1_40)
+* [Interior Design and Environment Art: Mastering Space, Mastering Place](https://www.youtube.com/watch?v=WWXsmnlmADc&t=8s&ab_channel=GDC)
+* [Video Game Environment Artist](https://www.youtube.com/watch?v=khlX1RMQbW0&ab_channel=InspirationTuts)
 
