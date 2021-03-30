@@ -23,3 +23,6 @@
 | [Breakerz GDD](http://www.lion-gv.com/v09/Portfolio/game-design/breakerz/gv-Breakerz-Design-Doc.pdf)
 ## Art Books
 [Dirty Bomb Art Book](http://db-design.splashdamage.com.s3-eu-west-1.amazonaws.com/the_art_of_dirty_bomb.pdf)
+
+## Templates
+[GDD](https://vitalzigns.itch.io/gdd)
