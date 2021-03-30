@@ -1,1 +1,0 @@
-Rigging in Maya
