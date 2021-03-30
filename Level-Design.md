@@ -8,6 +8,7 @@
 * [Singleplayer vs. Multiplayer Level Design](https://www.youtube.com/watch?v=PxpjRuATxKE&ab_channel=GDC)
 * [Revealing the Tricks Behind Hitman's Level Design](https://www.youtube.com/watch?v=sQ0LlNfr8ZI&ab_channel=Noclip-VideoGameDocumentaries)
 ## Podcast
-
+* [Lever Design Lobby](https://open.spotify.com/show/03OTDRAPsAiocSLCTEiXBn?si=NbGhWUrlRUmWdvSaqfNbxA)
+* [Level Design Podcast](https://open.spotify.com/show/4MX8DBjufpY3Vqk9HURyDo?si=0TVIwISsRD23weKqC9jFmA)
 ## Analysis 
 * [CrossCode's Brilliant Level Design](https://www.youtube.com/watch?v=Dk9OEt02aDE&ab_channel=GameSoup)
