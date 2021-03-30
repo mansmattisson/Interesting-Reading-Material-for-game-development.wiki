@@ -11,5 +11,11 @@
 | [Azrael's Tears Game Proposal](https://geekboss.com/wp-content/uploads/2017/10/Proposal.pdf)
 | [Nightmares Concept Document](http://www.giantsparrow.com/blog/news/wp-content/uploads/2018/04/Finch-Original-Concept-Doc.pdf)
 | [The Deus Ex Continuity Bible](http://www.nanoaugur.net/dx/bible/)
+| [Thief 4 Game concept ](https://drive.google.com/file/d/0B2_-knUokw90bGhZVkQxR1hYVHc/view)
+|[Rogue Legacy Design Notes](https://cellardoorgames.com/rogue-legacy-design-notes/)
+|[Apocalypse Now GDD](https://www.scribd.com/document/358623314/Apocalypse-Now-Game-Design-Document-Official)
+| [Street Fighter 4 Concept Document](http://www.lion-gv.com/v09/Portfolio/game-design/street_fighter_iv/sf4-concept-doc.pdf)
+| [Fighting Force Concept Document](http://www.lion-gv.com/v09/Portfolio/game-design/tony-jaa/Tony%20Jaa%20-%20concept%20document%20v1.pdf)
+| [Breakerz GDD](http://www.lion-gv.com/v09/Portfolio/game-design/breakerz/gv-Breakerz-Design-Doc.pdf)
 ## Art Books
 [Dirty Bomb Art Book](http://db-design.splashdamage.com.s3-eu-west-1.amazonaws.com/the_art_of_dirty_bomb.pdf)
