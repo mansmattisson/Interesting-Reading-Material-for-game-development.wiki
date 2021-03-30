@@ -10,8 +10,14 @@
 * [Think Like a Game Designer](https://www.thinklikeagamedesigner.com/podcast)
 ## Analysis
 * [Artificial Loneliness](https://www.youtube.com/watch?v=hUwTh4uSILg&t=378s&ab_channel=JacobGeller)
+
 # Sound Design
 * [Inside: A Game That Listens](https://open.spotify.com/show/7spDMpMZJ9dr3Ziu8bRwCA?si=AqHYkK-2QV-Rm6mhLASNtg)
 * [How to bring your game world to life with impactful sound design](https://www.gamesindustry.biz/articles/2020-08-03-how-to-bring-your-game-world-to-life-with-impactful-sound-design)
 * [Five Quick Sound Design Tips from Game Sound Design](https://soundgirls.org/five-quick-sound-design-tips-from-game-sound-design/)
 *  [The Power of Video Game Audio in Telling Visual Stories](https://www.gamedesigning.org/learn/video-game-sound/)
+
+Environment Design
+* [Game Environment Concept Art Fundamentals](https://learn.unity.com/project/game-environment-concept-design)
+* [GAME DESIGN AS AN INTERACTIVE LEARNINGENVIRONMENT FOR FOSTERING STUDENTS’ AND TEACHERS’MATHEMATICAL INQUIRY](https://www.researchgate.net/publication/226514983_Game_Design_as_an_Interactive_Learning_Environment_for_Fostering_Students'_and_Teachers'_Mathematical_Inquiry)
+* 
