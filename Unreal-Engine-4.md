@@ -25,3 +25,5 @@
 ## Plugins
 * [Flow Graph](https://www.youtube.com/watch?v=Rj76JP1f-I4&ab_channel=MothDoctor)
 *  
+## Websites
+* https://blueprintue.com/
