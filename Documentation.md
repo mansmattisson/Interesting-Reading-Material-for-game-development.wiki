@@ -2,6 +2,8 @@
 ## GDD (Game Design Documents)
 ### Articals
 [Creating A Great Design Document](https://www.gamasutra.com/view/feature/131632/creating_a_great_design_document.php)
+| [Why Game Documentation is Essential to a Satisfying User Experience](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.368.2342&rep=rep1&type=pdf)
+| 
 ### Examples
 [Grand Theft Auto GDD](https://www.gamedevs.org/uploads/grand-theft-auto.pdf)
 | [Doom Bible](https://5years.doomworld.com/doombible/doombible.pdf)
