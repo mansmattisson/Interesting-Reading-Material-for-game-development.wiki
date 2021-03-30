@@ -3,6 +3,8 @@
 ### Articals
 [Creating A Great Design Document](https://www.gamasutra.com/view/feature/131632/creating_a_great_design_document.php)
 | [Why Game Documentation is Essential to a Satisfying User Experience](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.368.2342&rep=rep1&type=pdf)
+| [How to Write a Game Design Document (GDD)](https://www.nuclino.com/articles/write-game-design-document)
+| [Game Development Documentation and Institutional Collection Development Policy](https://www.researchgate.net/publication/220923716_Game_development_documentation_and_institutional_collection_development_policy)
 | 
 ### Examples
 [Grand Theft Auto GDD](https://www.gamedevs.org/uploads/grand-theft-auto.pdf)
