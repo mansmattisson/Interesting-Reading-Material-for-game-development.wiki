@@ -10,5 +10,6 @@
 | [Dirty Bomb GDD](http://db-design.splashdamage.com.s3-eu-west-1.amazonaws.com/dirty_bomb-game_design_document.pdf)
 | [Azrael's Tears Game Proposal](https://geekboss.com/wp-content/uploads/2017/10/Proposal.pdf)
 | [Nightmares Concept Document](http://www.giantsparrow.com/blog/news/wp-content/uploads/2018/04/Finch-Original-Concept-Doc.pdf)
+| [The Deus Ex Continuity Bible](http://www.nanoaugur.net/dx/bible/)
 ## Art Books
 [Dirty Bomb Art Book](http://db-design.splashdamage.com.s3-eu-west-1.amazonaws.com/the_art_of_dirty_bomb.pdf)
