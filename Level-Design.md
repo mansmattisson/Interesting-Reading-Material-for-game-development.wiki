@@ -10,6 +10,7 @@
 * [Level Design & Environment Art Tips and Techniques](https://www.youtube.com/watch?v=xN_dHI3lbis&ab_channel=IntoGames)
 * [(Basics) Video Game Level Design](https://www.nuclino.com/articles/level-design)
 * [Linear/Multi-path/Open-world](https://iuliu-cosmin-oniscu.medium.com/linear-multi-path-open-world-level-design-7ef6a6831a05)
+* [Designing the Enemy AI of The Division 2](https://www.gamasutra.com/blogs/TommyThompson/20200228/358822/Designing_the_Enemy_AI_of_The_Division_2.php)
 * [Blockmesh Tips From David Shaver](https://80.lv/articles/blockmesh-tips-from-david-shaver/)
 ## Documentarys/ Talks 
 * [Ten Principles for Good Level Design](https://www.youtube.com/watch?v=iNEe3KhMvXM&t=2619s&ab_channel=GDC)
