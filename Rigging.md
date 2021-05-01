@@ -1,4 +1,6 @@
 # Maya
+## Playlists
+* [Advanced Rigging](https://www.youtube.com/playlist?list=PL8hZ6hQCGHMXKqaX9Og4Ow52jsU_Y5veH)
 ## Video
 * [Joints Fundamentals](https://www.youtube.com/watch?v=urC_TBQQA7o&ab_channel=antCGi)
 * [Connections & Constraints Fundamentals](https://www.youtube.com/watch?v=Fzpc2RpagGE&ab_channel=antCGi)
