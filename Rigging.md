@@ -31,6 +31,7 @@
 * [Advanced Limb Ribbon Deformers](https://www.youtube.com/watch?v=rV3Duv6DNoM&ab_channel=antCGi)
 * [Advanced Spline IK Based Spine](https://www.youtube.com/watch?v=KiqpzKUJKt0&ab_channel=antCGi)
 * [Advanced Spine, Neck & Head (Continued)](https://www.youtube.com/watch?v=nfx85TpN9Ts&ab_channel=antCGi)
+* [How to ll  Rig an Ik Leg in Autodesk Maya FAST and EASY](https://youtu.be/3t9RTNMlHd4)
 # Blender
 * [Learn Rigging in Blender [2.8/2.9] - BEST Courses and Tutorials](https://www.youtube.com/watch?v=-pfeECl70jQ&ab_channel=CGDive)
 * [Blender 2.92 Reference Manual](https://docs.blender.org/manual/en/latest/)
