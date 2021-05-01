@@ -1,3 +1,7 @@
+# ZBrush
+* [Intro to ZBrush Playlist](https://www.youtube.com/playlist?list=PLkzopwqcFevYqrk_0MKIaUwrWYILzYsp6)
+* [Getting Started with Sculpting](https://www.youtube.com/watch?v=_yKGfcp2z3k&list=PL1NCEZAtz587qcYA9gb7oSU0lDTuv3dfj&ab_channel=FlippedNormals)
+* [ZBrush Full Training Course](https://www.youtube.com/playlist?list=PLVHazu--pTqxs-l36R0D6EWm2RYORFKrV)
 # Maya
 ## Tutorials
 * [Intro to Maya: Basic Skills](https://www.youtube.com/watch?v=LJLo6MafPVM&list=PLD8E5717592CF5C26&ab_channel=MayaLearningChannel)
