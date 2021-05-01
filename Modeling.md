@@ -23,4 +23,5 @@
 * [Maya Interface Tour (Maya 2016)](https://www.youtube.com/watch?v=p62UfGJRvRs&list=PLD8E5717592CF5C26&index=29&ab_channel=MayaLearningChannel)
 ## Playlists
 * [Maya Tutorials](https://www.youtube.com/playlist?list=PLyMuCmXTUZG4uMfXMExf8KGJmXTYH4GIW)
+* [Modeling Character Tutorials](https://www.youtube.com/playlist?list=PLQtRubDk9mBSRMhplc9tuh0AVqpJDcODr)
 # Blender
