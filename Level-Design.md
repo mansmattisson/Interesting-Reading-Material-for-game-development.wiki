@@ -4,6 +4,7 @@
 * [How Inside's levels were designed](https://www.rockpapershotgun.com/how-insides-levels-were-designed)
 * [Molecule Design](https://iuliu-cosmin-oniscu.medium.com/molecule-design-439194cc82bf)
 * [Watch Dogs Legion - Level Design Talk ](https://iuliu-cosmin-oniscu.medium.com/watch-dogs-legion-the-borough-of-southwark-level-design-talk-a83dab505eb6)
+* [Spider-Man: Bus Terminal](https://docs.google.com/presentation/d/12cDl77JiBEZdXapjQ4GDXzliZtCVYrCVe5u_7aQdwNQ/edit?usp=sharing)
 * [Level Design: The Linear Labyrinth](https://www.gamasutra.com/blogs/JackPritz/20200304/359062/Level_Design_The_Linear_Labyrinth.php)
 * [LEVEL DESIGN TIPS TO IMPROVE YOUR GAMES!](https://www.tribality.com/2020/03/11/level-design-tips-to-improve-your-games/)
 * [Blockmesh Tips From David Shaver](https://80.lv/articles/blockmesh-tips-from-david-shaver/)
@@ -24,3 +25,4 @@
 ## Analysis 
 * [CrossCode's Brilliant Level Design](https://www.youtube.com/watch?v=Dk9OEt02aDE&ab_channel=GameSoup)
 * [Level Design Analysis: Oxenfurt level in The Witcher 3: Wild Hunt](https://www.gamasutra.com/blogs/EduardoTassi/20200812/367874/Level_Design_Analysis_Oxenfurt_level_in_The_Witcher_3_Wild_Hunt.php)
+* [SpiderMan: Level Design Portfolio (Max Pears)](https://www.youtube.com/watch?v=J4xIibna2jU&ab_channel=LevelDesignLobby)
