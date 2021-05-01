@@ -24,4 +24,9 @@
 ## Playlists
 * [Maya Tutorials](https://www.youtube.com/playlist?list=PLyMuCmXTUZG4uMfXMExf8KGJmXTYH4GIW)
 * [Modeling Character Tutorials](https://www.youtube.com/playlist?list=PLQtRubDk9mBSRMhplc9tuh0AVqpJDcODr)
+## Foliage
+* [Create Foliage for games FAST](https://www.youtube.com/watch?v=KNmhUGTd524&ab_channel=GameArtistsMastersAcademyGAMA)
+* [Beginners Foliage Tutorial in Maya](https://www.youtube.com/watch?v=MiyoHk3u1hw&ab_channel=JayAlexander)
+* [Creating the Leaves in Maya, ZBrush](https://www.youtube.com/watch?v=Ycu3A_vf-YU&ab_channel=TrimitKala)
+* [stylized plants and grass](https://www.youtube.com/watch?v=XwnzQYr2oHI&ab_channel=3dEx)
 # Blender
