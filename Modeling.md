@@ -4,6 +4,7 @@
 * [ZBrush Full Training Course](https://www.youtube.com/playlist?list=PLVHazu--pTqxs-l36R0D6EWm2RYORFKrV)
 # Maya
 ## Tutorials
+* [Manually adding an outline to a model in Maya](https://www.youtube.com/watch?v=awHQ7KNvI2w¨)
 * [Intro to Maya: Basic Skills](https://www.youtube.com/watch?v=LJLo6MafPVM&list=PLD8E5717592CF5C26&ab_channel=MayaLearningChannel)
 * [Intro to Maya: Shaping and positioning objects](https://www.youtube.com/watch?v=a_GbI-au6v4&list=PLD8E5717592CF5C26&index=2&ab_channel=MayaLearningChannel)
 * [Intro to Maya: Building your first model](https://www.youtube.com/watch?v=REUu3R0LgOM&list=PLD8E5717592CF5C26&index=3&ab_channel=MayaLearningChannel)
