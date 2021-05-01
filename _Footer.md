@@ -1,4 +1,8 @@
 # Books
+## Animating/Rigging
+## Level Design
+## Game Design
+## Programing/Scripting
 * [Game production handbook (second edition)](https://books.google.se/books?hl=sv&lr=&id=laiOw5WkdEcC&oi=fnd&pg=PP2&dq=game+documentation+articles&ots=WhLy3GtVjE&sig=udboFmM6-rwqSaLFi6i5PiJtCng&redir_esc=y#v=onepage&q&f=false)
 * [ Elements of Game Design](https://www.amazon.com/gp/product/0262043912/ref=ox_sc_act_title_1?smid=ATVPDKIKX0DER&psc=1)
 * [The Game Narrative Toolbox](https://www.amazon.com/gp/product/1138787086/ref=ox_sc_act_title_2?smid=A1C79WJQJ5SBBJ&psc=1)
