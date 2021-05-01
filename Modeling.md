@@ -21,4 +21,6 @@
 * [Maya Basics - Changing display modes](https://www.youtube.com/watch?v=bdf2kwdc36Y&list=PLD8E5717592CF5C26&index=20&ab_channel=MayaLearningChannel)
 * [Maya Basics - Setting up the view panel](https://www.youtube.com/watch?v=JtF9XsAD5mg&list=PLD8E5717592CF5C26&index=21&ab_channel=MayaLearningChannel)
 * [Maya Interface Tour (Maya 2016)](https://www.youtube.com/watch?v=p62UfGJRvRs&list=PLD8E5717592CF5C26&index=29&ab_channel=MayaLearningChannel)
+## Playlists
+* [Maya Tutorials](https://www.youtube.com/playlist?list=PLyMuCmXTUZG4uMfXMExf8KGJmXTYH4GIW)
 # Blender
