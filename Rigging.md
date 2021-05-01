@@ -48,3 +48,4 @@
 * [Rigging Adding Animation](https://www.youtube.com/watch?v=5_hy-OQBDXU&list=PLbjn7kaP877tIyvo7zxExzSJQTDStwOjU&index=13&ab_channel=LevelPixelLevel)
 * [Rigging Exporting the FBX Files](https://www.youtube.com/watch?v=4quOGOQuerQ&list=PLbjn7kaP877tIyvo7zxExzSJQTDStwOjU&index=14&ab_channel=LevelPixelLevel)
 * [Rigging Unity Controller Test](https://www.youtube.com/watch?v=E3_eTy_Z6xI&list=PLbjn7kaP877tIyvo7zxExzSJQTDStwOjU&index=16&ab_channel=LevelPixelLevel)
+* [Rigging For Animation](https://www.youtube.com/playlist?list=PLbjn7kaP877uiJHEY3u3dCZiyhALOmzhS)
