@@ -29,5 +29,22 @@
 * [Advanced Limb Ribbon Deformers](https://www.youtube.com/watch?v=rV3Duv6DNoM&ab_channel=antCGi)
 * [Advanced Spline IK Based Spine](https://www.youtube.com/watch?v=KiqpzKUJKt0&ab_channel=antCGi)
 * [Advanced Spine, Neck & Head (Continued)](https://www.youtube.com/watch?v=nfx85TpN9Ts&ab_channel=antCGi)
-* 
 # Blender
+* [Learn Rigging in Blender [2.8/2.9] - BEST Courses and Tutorials](https://www.youtube.com/watch?v=-pfeECl70jQ&ab_channel=CGDive)
+* [Blender 2.92 Reference Manual](https://docs.blender.org/manual/en/latest/)
+## Tutorials
+* [Rigging Deform Bones](https://www.youtube.com/watch?v=urWpSFpFWeU&ab_channel=LevelPixelLevel)
+* [Rigging Weight Paint Introduction](https://www.youtube.com/watch?v=wuo6B79CNvU&ab_channel=LevelPixelLevel)
+* [Rigging More Weight Painting](https://www.youtube.com/watch?v=GRHWBNiDfAc&ab_channel=LevelPixelLevel)
+* [Rigging Hands](https://www.youtube.com/watch?v=FealX6Shfec&ab_channel=LevelPixelLevel)
+* [Rigging Spine Weights](https://www.youtube.com/watch?v=bmyrJ8HNJbQ&ab_channel=LevelPixelLevel)
+* [Rigging Adding The Spine And Root Controls](https://www.youtube.com/watch?v=5pojDeUYxIU&ab_channel=LevelPixelLevel)
+* [Rigging Adding The Leg IK](https://www.youtube.com/watch?v=HdsnjA9Mk4U&ab_channel=LevelPixelLevel)
+* [Rigging Adding The Foot Roll Controls](https://www.youtube.com/watch?v=Jh1gs21_OSI&ab_channel=LevelPixelLevel)
+* [Rigging Adding FK Arms](https://www.youtube.com/watch?v=BErlQmnrY_U&list=PLbjn7kaP877tIyvo7zxExzSJQTDStwOjU&index=9&ab_channel=LevelPixelLevel)
+* [Rigging Adding The IK Arms](https://www.youtube.com/watch?v=f1NNZBzT7Z8&list=PLbjn7kaP877tIyvo7zxExzSJQTDStwOjU&index=10&ab_channel=LevelPixelLevel)
+* [Rigging Adding The Face Controls](https://www.youtube.com/watch?v=oJRk7oC8uPU&list=PLbjn7kaP877tIyvo7zxExzSJQTDStwOjU&index=11&ab_channel=LevelPixelLevel)
+* [Rigging Testing The Rig](https://www.youtube.com/watch?v=qajeEoUioyU&list=PLbjn7kaP877tIyvo7zxExzSJQTDStwOjU&index=12&ab_channel=LevelPixelLevel)
+* [Rigging Adding Animation](https://www.youtube.com/watch?v=5_hy-OQBDXU&list=PLbjn7kaP877tIyvo7zxExzSJQTDStwOjU&index=13&ab_channel=LevelPixelLevel)
+* [Rigging Exporting the FBX Files](https://www.youtube.com/watch?v=4quOGOQuerQ&list=PLbjn7kaP877tIyvo7zxExzSJQTDStwOjU&index=14&ab_channel=LevelPixelLevel)
+* [Rigging Unity Controller Test](https://www.youtube.com/watch?v=E3_eTy_Z6xI&list=PLbjn7kaP877tIyvo7zxExzSJQTDStwOjU&index=16&ab_channel=LevelPixelLevel)
