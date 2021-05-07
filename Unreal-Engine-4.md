@@ -20,6 +20,7 @@
 ## Materials
 * [Vertex Painting](https://www.youtube.com/watch?v=oCWcH_Mktz8&ab_channel=underscore)
 * [Hight blend with Vertex Painting](https://www.youtube.com/watch?v=-h4-h8zyVzE&t=1878s&ab_channel=NoahIlbery)
+* [Ordered Dithering as a Material Transparency Alternative](https://www.youtube.com/watch?v=jHVvqU7Lrxg&ab_channel=Okari)
 ## Other
 * [Day Night Cycle](https://www.youtube.com/watch?v=DJGbhBkOT2Y&ab_channel=ShojibTutorials)
 ## Plugins
