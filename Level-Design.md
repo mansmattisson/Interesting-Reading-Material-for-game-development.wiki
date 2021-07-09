@@ -27,3 +27,5 @@
 * [CrossCode's Brilliant Level Design](https://www.youtube.com/watch?v=Dk9OEt02aDE&ab_channel=GameSoup)
 * [Level Design Analysis: Oxenfurt level in The Witcher 3: Wild Hunt](https://www.gamasutra.com/blogs/EduardoTassi/20200812/367874/Level_Design_Analysis_Oxenfurt_level_in_The_Witcher_3_Wild_Hunt.php)
 * [SpiderMan: Level Design Portfolio (Max Pears)](https://www.youtube.com/watch?v=J4xIibna2jU&ab_channel=LevelDesignLobby)
+## Video
+* [6 Instant Level Design Flow Tips as Seen in "Mirror's Edge"](https://www.youtube.com/watch?v=TPBQHYquLtA&ab_channel=WorldofLevelDesign)
